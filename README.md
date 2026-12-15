@@ -1,92 +1,86 @@
-<!-- Banner Image -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/your-github-username/your-github-username/main/assets/banner.gif" alt="Banner" />
-</p>
+# Hi, I'm Saurav Kumar 👋
 
-<h1 align="center">Hey there, I'm <span style="color:#38B2AC">Saurav</span> 👋</h1>
-<p align="center">
-  <i>Software Engineer | Full Stack Developer | MERN Enthusiast | Cloud Explorer</i>
-</p>
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/saurav2520/saurav2520/main/assets/banner.gif](https://raw.githubusercontent.com/saurav2520/saurav2520/main/assets/banner.gif)" alt="Saurav's Banner" width="100%" /> \</p>
 
----
+\<p align="center">   \<img src="./assets/profile.png" width="120" alt="Saurav Pixel Avatar" /> \</p>
 
-## 🧑‍💻 About Me  
+\<h3 align="center">Software Engineer | Full Stack Developer | MERN Enthusiast\</h3>
 
-✨ Passionate **Full-Stack Developer** who enjoys transforming complex problems into elegant and scalable solutions.  
-⚡ Skilled in building **end-to-end applications**, from interactive UIs to deploying on the cloud.  
-🌱 Currently exploring **Cloud-native apps** & **AI-powered solutions**.  
+\<p align="center">   Building meaningful solutions through code, creativity and continuous learning. \</p>
 
 ---
 
-## 🛠️ Tech Stack & Tools  
+## About Me
 
-<p align="center">
-  <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=c,java,python,javascript,typescript" />
-  <!-- Frameworks -->
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind" />
-  <!-- Databases -->
-  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,redis" />
-  <!-- DevOps -->
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,linux" />
-</p>
+- Passionate Full-Stack Developer who enjoys building elegant and scalable applications.
+- Interested in developing end-to-end solutions, from interactive interfaces to cloud deployment.
+- Currently exploring cloud-native applications and AI-powered solutions.
+- Always learning, experimenting and improving my problem-solving skills.
 
 ---
 
-## ⚒️ Projects in Focus  
+## Tech Stack & Tools
 
-🚁 **AgriDrone** – Drone-based smart agriculture system with real-time monitoring, ML insights, and farmer-friendly dashboards.  
-💳 **LifeLink** – A medical emergency wallet that speaks for you when you can’t.  
-💡 **CodeFeasta** – Logical & real-world coding challenges for first-year learners.  
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,java,python,javascript,typescript,react,nodejs,express,tailwind,mongodb,postgresql,redis,aws,docker,git,linux&perline=8](https://skillicons.dev/icons?i=c,java,python,javascript,typescript,react,nodejs,express,tailwind,mongodb,postgresql,redis,aws,docker,git,linux\&perline=8)" /> \</p>
 
 ---
 
-## 🚀 Competitive Programming Journey  
+## Featured Projects
 
-<p align="center">
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="250px" alt="Coding Animation"/>
-</p>
-
-📍 Sharpening my **problem-solving skills** every day through DSA and CP.  
-- 🟠 **LeetCode:** [Visit Profile](https://leetcode.com/u/saurav2520/)  
-- 🟢 **GeeksforGeeks:** [Visit Profile](https://www.geeksforgeeks.org/user/saurav2520/)  
-
-### 📊 LeetCode Stats  
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/saurav2520?theme=radical&font=Baloo%202&ext=heatmap" alt="LeetCode Stats"/>
-</p>
+| Project        | Description                                                                                 |
+| -------------- | ------------------------------------------------------------------------------------------- |
+| **AgriDrone**  | Smart agriculture system with drone monitoring, ML insights and farmer-friendly dashboards. |
+| **LifeLink**   | A medical emergency wallet designed to communicate critical information when you cannot.    |
+| **CodeFeasta** | Real-world coding challenges designed for first-year learners.                              |
 
 ---
 
-## 🔥 GitHub Stats  
+## Competitive Programming
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saurav2520&show_icons=true&theme=radical" height="160px"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saurav2520&theme=radical" height="160px"/>
-</p>
+Continuously improving my problem-solving skills through Data Structures, Algorithms and competitive programming.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurav2520&layout=compact&theme=radical" height="130px"/>
-</p>
+- [LeetCode](https://leetcode.com/u/saurav2520/)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/user/saurav2520/)
 
----
+### LeetCode Statistics
 
-## 🌐 Let’s Connect!  
-
-<p align="center">
-  <a href="mailto:sauravkumar70799@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/saurav2520" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/saurav2520"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+\<p align="center">   \<img src="[https://leetcard.jacoblin.cool/saurav2520?theme=light&font=Baloo%202&ext=heatmap](https://leetcard.jacoblin.cool/saurav2520?theme=light\&font=Baloo%202\&ext=heatmap)" alt="LeetCode Stats" /> \</p>
 
 ---
 
-## 🧠 Quote I Live By  
+## GitHub Statistics
 
-> _“The best way to predict the future is to create it.” – Alan Kay_  
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=saurav2520&show_icons=true&theme=default&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=saurav2520\&show_icons=true\&theme=default\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=saurav2520&layout=compact&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=saurav2520\&layout=compact\&theme=default\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=saurav2520&theme=default&hide_border=true](https://streak-stats.demolab.com?user=saurav2520\&theme=default\&hide_border=true)" />
+\</p>
 
 ---
 
-⭐ _Thanks for visiting my profile!_  
-🔥 _Check out my repos, raise issues, or collaborate on something exciting._  
-✨ _Meanwhile, catch me grinding on **LeetCode & GFG**_ 😉  
+## Connect With Me
+
+\<p align="center">
+&#x20; \<a href="mailto\:sauravkumar70799\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/saurav2520](https://www.linkedin.com/in/saurav2520)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/saurav2520](https://github.com/saurav2520)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-24292F?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"The best way to predict the future is to create it."\</i>
+\</p>
+
+\<p align="center">
+&#x20; Thanks for visiting my profile. Feel free to explore my repositories and connect!
+\</p>
