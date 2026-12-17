@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi, I'm Saurav Kumar 👋</h1>
 
-<h3 align="center">Software Engineer | Full Stack Developer | MERN Enthusiast</h3>
+<h3 align="center">Software Engineer | Full Stack Developer </h3>
 
 <p align="center">
   Building meaningful solutions through code, creativity and continuous learning.
